@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">184</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="save">Simpan</string>
+    <string name="add_post">Tambah Post</string>
+    <string name="add_new_post">Tambah Post Baru</string>
+    <string name="username">Username</string>
+    <string name="write_a_caption">Tulis caption...</string>
+    <string name="add_image">Tambah Gambar</string>
+    <string name="image_preview">Image preview</string>
+    <string name="caption">caption</string>
+    <string name="more_options">More options</string>
+    <string name="post_image">Post image</string>
+    <string name="story_image">Story image</string>
+    <string name="post_caption_placeholder">Ini caption post</string>
+    <string name="more">More</string>
+</resources>
